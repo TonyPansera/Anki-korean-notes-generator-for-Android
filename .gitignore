@@ -1,15 +1,23 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
+# Gradle
+.gradle/
 /build
 /captures
 .externalNativeBuild
 .cxx
+
+# Kotlin
+.kotlin/
+
+# Local configuration (SDK path, machine-specific settings)
 local.properties
+
+# IDE — Android Studio regenerates all of this on import
+.idea/
+*.iml
+.DS_Store
+
+# Build outputs and signing keys
+*.apk
+*.aab
+*.keystore
+*.jks
